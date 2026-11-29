@@ -1,0 +1,13 @@
+body { font-family: system-ui, sans-serif; max-width: 960px; margin: 0 auto; padding: 16px; background: #fff; color: #222; }
+nav a { margin-right: 12px; }
+table { border-collapse: collapse; margin: 8px 0 16px; display: block; overflow-x: auto; }
+th, td { border: 1px solid #ccc; padding: 4px 8px; text-align: left; }
+th { background: #f3f3f3; }
+pre { background: #f6f6f6; padding: 8px; overflow-x: auto; font-size: 13px; }
+details { margin-bottom: 16px; }
+form { margin: 8px 0 16px; }
+fieldset { margin-bottom: 16px; }
+label { display: block; margin: 4px 0; }
+.error { color: #b00020; }
+.ok { color: #1b5e20; }
+img { max-width: 100%; }
